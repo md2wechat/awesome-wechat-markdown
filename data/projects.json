@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-10-09",
+  "reviewedAt": "2026-12-13",
   "activityDefinition": "Latest commit on the repository default branch, using the UTC committer date.",
   "projects": [
     {
@@ -225,6 +225,23 @@
       ],
       "limitations": "需要公众号 AppID 和 AppSecret；素材、草稿与发布工具会改变公众号数据。",
       "relationship": "independent"
+    },
+    {
+      "id": "social-draft-kit",
+      "name": "social-draft-kit",
+      "category": "mcp",
+      "entry": "https://github.com/jinqianxi/social-draft-kit",
+      "deployment": "CLI / MCP / Python source install",
+      "license": "MIT",
+      "lastActivity": "2026-12-13",
+      "status": "verified",
+      "evidenceUrls": [
+        "https://github.com/jinqianxi/social-draft-kit/blob/cda683c954fca13f014fc40ab5e270702ba77849/README.md",
+        "https://github.com/jinqianxi/social-draft-kit/blob/cda683c954fca13f014fc40ab5e270702ba77849/LICENSE",
+        "https://github.com/jinqianxi/social-draft-kit/commit/cda683c954fca13f014fc40ab5e270702ba77849"
+      ],
+      "limitations": "纯离线生成微信白名单 HTML、双封面、小红书卡片与风控前检报告，不直接写入公众号后台；Linux 渲染中文图需安装 Noto CJK 字体。",
+      "relationship": "maintainer-submitted: submitted by the repository maintainer (jinqianxi)"
     },
     {
       "id": "md2wechat-mcp-server",
