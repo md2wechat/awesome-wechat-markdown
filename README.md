@@ -4,7 +4,7 @@
 
 这里收集微信公众号写作、排版、发布、同步和归档工具。先按任务缩小范围，再结合部署方式、许可证和实际限制选择适合自己的项目。
 
-更新于 2026-10-09 · [我们怎样确认信息](METHODOLOGY.md) · [提交项目或更正](CONTRIBUTING.md)
+更新于 2026-12-13 · [我们怎样确认信息](METHODOLOGY.md) · [提交项目或更正](CONTRIBUTING.md)
 
 ## 按任务找工具
 
@@ -52,6 +52,7 @@
 | [wenyan-mcp](https://github.com/caol64/wenyan-mcp) | MCP、npm、Docker；Markdown 排版与微信公众号发布 | Apache-2.0 | 2026-04-29 | 需要 MCP 客户端；公众号发布还需要账号凭证 |
 | [wechat-publisher-mcp](https://github.com/BobGod/wechat-publisher-mcp) | MCP、源码安装；Markdown 转换、封面、预览与发布 | MIT | 2025-07-10 | npm 包尚未发布，安装示例仍含占位地址；发布会改变公众号数据，需要相应权限 |
 | [wechat-official-account-mcp](https://github.com/xwang152-jack/wechat-official-account-mcp) | MCP、npm、源码安装；素材、草稿与发布接口 | MIT | 2026-05-25 | 需要公众号密钥；素材、草稿与发布操作会改变公众号数据 |
+| [social-draft-kit](https://github.com/jinqianxi/social-draft-kit) | CLI、MCP、Python 源码安装；微信白名单 HTML、双封面、小红书卡片离线打包与风控前检 | MIT | 2026-12-13 | 纯离线准备与预检，不直接写入公众号后台；Linux 渲染中文图需安装 Noto CJK 字体 |
 
 ### 编辑器插件
 
