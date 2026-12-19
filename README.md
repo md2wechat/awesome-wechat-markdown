@@ -4,7 +4,7 @@
 
 这里收集微信公众号写作、排版、发布、同步和归档工具。先按任务缩小范围，再结合部署方式、许可证和实际限制选择适合自己的项目。
 
-更新于 2026-10-09 · [我们怎样确认信息](METHODOLOGY.md) · [提交项目或更正](CONTRIBUTING.md)
+更新于 2026-12-19 · [我们怎样确认信息](METHODOLOGY.md) · [提交项目或更正](CONTRIBUTING.md)
 
 ## 按任务找工具
 
@@ -30,6 +30,7 @@
 | [MDX Notes](https://github.com/maqi1520/mdx-notes) | Web、桌面；MDX 写作、微信复制及 HTML、PDF 导出 | GPL-3.0 | 2025-03-25 | 默认分支是桌面版，Web 版位于另一分支 |
 | [WeMD](https://github.com/tenngoxars/WeMD) | Web、Electron、Docker；主题、公式、图表与 HTML 复制 | MIT | 2026-08-21 | 深色模式和公众号后台效果仍应在发布前预览 |
 | [Raphael Publish](https://github.com/liuxiaopai-ai/raphael-publish) | Web、静态部署；富文本转 Markdown、微信复制、HTML/PDF 导出 | MIT | 2026-04-05 | 第三方在线实例的数据处理方式需自行确认 |
+| [公众号 Creator](https://github.com/shizhen-yi/wechat-official-account-creator) | 浏览器离线打开 index.html，核对原句和本地配图，预览手机稿并导出 HTML | MIT | 2026-12-19 | 仅支持部分 Markdown 语法，不能直接发布到微信 |
 
 ### 发布与同步
 

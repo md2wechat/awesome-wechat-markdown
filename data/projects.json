@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-10-09",
+  "reviewedAt": "2026-12-19",
   "activityDefinition": "Latest commit on the repository default branch, using the UTC committer date.",
   "projects": [
     {
@@ -104,6 +104,23 @@
       ],
       "limitations": "采用复制发布流程；第三方在线实例的数据处理方式需自行确认。",
       "relationship": "independent"
+    },
+    {
+      "id": "wechat-official-account-creator",
+      "name": "公众号 Creator",
+      "category": "editor-formatting",
+      "entry": "https://github.com/shizhen-yi/wechat-official-account-creator",
+      "deployment": "Offline browser / local HTML",
+      "license": "MIT",
+      "lastActivity": "2026-12-19",
+      "status": "verified",
+      "evidenceUrls": [
+        "https://github.com/shizhen-yi/wechat-official-account-creator/blob/0a4b8cf1424ce2c50398503fec986f61aa30c094/README.md",
+        "https://github.com/shizhen-yi/wechat-official-account-creator/blob/0a4b8cf1424ce2c50398503fec986f61aa30c094/LICENSE",
+        "https://github.com/shizhen-yi/wechat-official-account-creator/commit/0a4b8cf1424ce2c50398503fec986f61aa30c094"
+      ],
+      "limitations": "仅支持部分 Markdown 语法，不能直接发布到微信，最终排版需在公众号后台复核。",
+      "relationship": "maintainer: submitted by shizhen-yi, the project maintainer, independent of md2wechat"
     },
     {
       "id": "wechatsync",
