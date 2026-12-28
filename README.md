@@ -4,7 +4,7 @@
 
 这里收集微信公众号写作、排版、发布、同步和归档工具。先按任务缩小范围，再结合部署方式、许可证和实际限制选择适合自己的项目。
 
-更新于 2026-10-09 · [我们怎样确认信息](METHODOLOGY.md) · [提交项目或更正](CONTRIBUTING.md)
+更新于 2026-12-28 · [我们怎样确认信息](METHODOLOGY.md) · [提交项目或更正](CONTRIBUTING.md)
 
 ## 按任务找工具
 
@@ -52,6 +52,7 @@
 | [wenyan-mcp](https://github.com/caol64/wenyan-mcp) | MCP、npm、Docker；Markdown 排版与微信公众号发布 | Apache-2.0 | 2026-04-29 | 需要 MCP 客户端；公众号发布还需要账号凭证 |
 | [wechat-publisher-mcp](https://github.com/BobGod/wechat-publisher-mcp) | MCP、源码安装；Markdown 转换、封面、预览与发布 | MIT | 2025-07-10 | npm 包尚未发布，安装示例仍含占位地址；发布会改变公众号数据，需要相应权限 |
 | [wechat-official-account-mcp](https://github.com/xwang152-jack/wechat-official-account-mcp) | MCP、npm、源码安装；素材、草稿与发布接口 | MIT | 2026-05-25 | 需要公众号密钥；素材、草稿与发布操作会改变公众号数据 |
+| [songguo](https://github.com/co-pine/songguo) | MCP、CLI、npm；离线 Markdown 排版、五平台规范校验与远程松果看板代理 | MIT | 2026-12-09 | 离线排版结果需手动复制到公众号后台；查询多平台数据或推送草稿箱需配置 `SONGGUO_TOKEN` |
 
 ### 编辑器插件
 
@@ -84,6 +85,8 @@
 四个平台原始证据日期为 2026-09-06，已超过 30 天复核期限；当前均为 `review-due`，上述安装机制信息仅作历史参考，本轮未执行宿主实测。
 
 ## 最近更新
+
+- 2026-12-28：新增 MCP 项目 `co-pine/songguo`（核对默认分支 README、MIT 许可证与提交 `871fe1fbb554484b69133f578a12697a6ecc77a0`）；其他项目与四办公 Agent 沿用各自核对记录。
 
 - 2026-10-09：同步 Wiki 的证据到期状态和固定来源；保留原始日期与验证边界，不提升平台支持状态。
 
