@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-10-09",
+  "reviewedAt": "2026-12-28",
   "activityDefinition": "Latest commit on the repository default branch, using the UTC committer date.",
   "projects": [
     {
@@ -225,6 +225,23 @@
       ],
       "limitations": "需要公众号 AppID 和 AppSecret；素材、草稿与发布工具会改变公众号数据。",
       "relationship": "independent"
+    },
+    {
+      "id": "songguo",
+      "name": "songguo",
+      "category": "mcp",
+      "entry": "https://github.com/co-pine/songguo",
+      "deployment": "MCP / CLI / npm / TypeScript SDK",
+      "license": "MIT",
+      "lastActivity": "2026-12-09",
+      "status": "verified",
+      "evidenceUrls": [
+        "https://github.com/co-pine/songguo/blob/871fe1fbb554484b69133f578a12697a6ecc77a0/README.md",
+        "https://github.com/co-pine/songguo/blob/871fe1fbb554484b69133f578a12697a6ecc77a0/LICENSE",
+        "https://github.com/co-pine/songguo/commit/871fe1fbb554484b69133f578a12697a6ecc77a0"
+      ],
+      "limitations": "离线排版与多平台规范校验免登录运行，结果需手动复制到公众号后台；查询多平台数据、同行文章或推送草稿箱需配置 SONGGUO_TOKEN 接入松果看板远程服务，不执行自动公开发布。",
+      "relationship": "maintainer: submitted by the co-pine/songguo maintainer"
     },
     {
       "id": "md2wechat-mcp-server",
